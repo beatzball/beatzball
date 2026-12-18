@@ -12,8 +12,6 @@ These days I'm building [**roost**](https://github.com/beatzball/roost), one tmu
 - [boardwalk](https://github.com/beatzball/boardwalk) - a live browser board for the agents in your roost
 - [sandpiper](https://github.com/beatzball/sandpiper) - self-hosted microVMs for AI agents and apps, early days
 
-<a href="https://swoop.sh"><img width="600" src="https://raw.githubusercontent.com/beatzball/swoop/main/demo/swoop.gif" alt="swoop, a keyboard launcher, filtering apps and opening its action menu"></a>
-
 **Web**
 
 - [litro](https://github.com/beatzball/litro) - server-rendered sites, AI agents whose tools return real UI components, and MCP, powered by Nitro ([litro.dev](https://litro.dev))
@@ -36,3 +34,18 @@ These days I'm building [**roost**](https://github.com/beatzball/roost), one tmu
 - plume - lets a terminal agent show you a real UI and get your answer back
 
 You can find me on Mastodon [@beatzball@fosstodon.org](https://caribou.quest/@beatzball@fosstodon.org) and Bluesky [@beatzball.bsky.social](https://caribou.quest/@beatzball.bsky.social).
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/beatzball/swoop"><b>swoop</b></a><br><a href="https://github.com/beatzball/swoop"><img src="https://raw.githubusercontent.com/beatzball/swoop/main/demo/swoop.gif" alt="swoop, a keyboard launcher, filtering apps and opening its action menu"></a></td>
+<td width="50%" valign="top"><a href="https://swoop.sh"><b>swoop.sh</b></a><br><a href="https://swoop.sh"><img src="assets/swoop-site.png" alt="The swoop site: fzf finds, libghostty draws, any program can be an extension"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://litro.dev"><b>litro.dev</b></a><br><a href="https://litro.dev"><img src="assets/litro-site.png" alt="The litro site: one framework for creating agents"></a></td>
+<td width="50%" valign="top"><a href="https://roosting.dev"><b>roosting.dev</b></a><br><a href="https://roosting.dev"><img src="assets/roost-site.png" alt="The roost site: see what every agent is doing"></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>falconry</b>, still private<br><img src="assets/falconry.png" alt="The falconry web app, where a local model explains why owls fly quietly"></td>
+<td width="50%" valign="top"><b>jess</b>, still private<br><img src="assets/jess.png" alt="jess in a terminal, finding a bug in a small Go program, fixing it and running the tests"></td>
+</tr>
+</table>
