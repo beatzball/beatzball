@@ -1,5 +1,7 @@
 ### Hi, I'm beatzball 👋
 
+**Local-first tools that your AI agents run on.**
+
 I'm a software engineering manager and product leader who still codes. In my spare time I build tools for the terminal, the web and AI agents. It has turned into a bit of an aviary: owls, falcons, a sandpiper, and a roost to keep them in.
 
 These days I'm building [**roost**](https://github.com/beatzball/roost), one tmux view for all your AI coding agents, and [**litro**](https://github.com/beatzball/litro), one framework for building sites, apps, and AI agents with web components. Every project site on this page runs on litro.
